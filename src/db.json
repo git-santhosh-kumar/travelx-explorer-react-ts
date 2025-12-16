@@ -1,0 +1,15 @@
+{
+  "destinations": [
+    {
+      "id": "e00f",
+      "name": "SANTHOSH",
+      "city": "Bangalore",
+      "category": "Beach",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxX1lfRzd4vUrRj3w3BtuV-tdrluDPA57HpdB39DwZgxxTY568c7qkWr4-5684X3_023Hi7dX3OXNqqbr-AhuRIj3DY5xDJUTLxn7JXFUX15r7ZTQgqrr7zZUDAd94iRRJFyOW2qw=w810-h468-n-k-no",
+      "rating": "0.2",
+      "priceRange": "24000",
+      "description": "",
+      "bestTime": "August"
+    }
+  ]
+}
